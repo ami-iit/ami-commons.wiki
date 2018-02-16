@@ -6,4 +6,4 @@ The iCub line has a shared repository where are stored all the configuration fil
 
 Note:
 * If you experience any issue with the commercial libraries, try first to [update](https://github.com/loc2/loc2-commons/wiki/Setup-SVN-folder#svn-workflow) your local copy.
-* Before uploading your modification to the *remote* server, remember to [delete Creo versioning files](https://github.com/loc2/loc2-commons/wiki/Delete-PTC-Creo-backup-files).
+* Before [committing](https://github.com/loc2/loc2-commons/wiki/Setup-SVN-folder#svn-workflow) your modification to the *remote* server, or before [reverting](https://github.com/loc2/loc2-commons/wiki/Setup-SVN-folder#svn-workflow) your local changes **remember** to [delete Creo versioning files](https://github.com/loc2/loc2-commons/wiki/Delete-PTC-Creo-backup-files).
