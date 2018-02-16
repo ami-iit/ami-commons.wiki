@@ -3,7 +3,7 @@ PTC Creo handles different file revision by incrementing a counter at the end of
 
 Usually, when saving PTC Creo creates a new file with the same name and extension, but with the version incremented of 1 unit. While this behavior is desiderable to easily retrive previous version of your files, is not suitable to store the data in a version control system (e.g. [Subversion](https://en.wikipedia.org/wiki/Apache_Subversion)). In particular, in our SVN servers, we store only files that end with revision ".**1**".
 
-We generally use the Spekan Purge Tool to easily **delete** all the files that have a revision smaller than the highest, and **rename** the highest to `".1"`.
+We generally use the [Spekan Purge Tool](https://github.com/loc2/loc2-commons/blob/master/tools/PurgeTool.zip) to easily **delete** all the files that have a revision smaller than the highest, and **rename** the highest to `".1"`.
 
 **Note**:
 
