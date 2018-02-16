@@ -1,4 +1,4 @@
-We use a [Subversion](https://en.wikipedia.org/wiki/Apache_Subversion) system to collaborate with large (binary or not) files.
+In certain situations, we use a [Subversion](https://en.wikipedia.org/wiki/Apache_Subversion) system to collaborate with large (binary or not) files.
 
 In order to access a SVN repository you need to have:
 
