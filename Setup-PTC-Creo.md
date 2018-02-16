@@ -1,0 +1,9 @@
+When using Creo you might need to use commercial components libraries or customize the functionalities by editing different [configuration files](https://help.ptc.com/creo_hc/creo30_optm_hc/usascii/index.html#page/optm/options_modeler/fund_five_sub/About_Configuration_Files.html).
+
+The iCub line has a shared repository were are stored all the configuration files and commercial components used for the iCub project. If you want to use the libraries and the configuration files provided by the iCub project, please follow this simple procedure:
+* create a local copy of the [iCub SVN repository](https://svn.robotology.eu/repos/iCubHardware-pub/trunk/mechanics/) (follow [this guide](https://github.com/loc2/loc2-commons/wiki/Setup-SVN-folder) if you don't know how to use SVN);
+    set the "start in" folder of your Creo shortcut to point to the local copy, i.e. where the file "config.pro" is located;
+
+Note:
+
+If you experience any issue with the commercial libraries, try first to [update](https://github.com/loc2/loc2-commons/wiki/Setup-SVN-folder#svn-workflow) your local copy.
