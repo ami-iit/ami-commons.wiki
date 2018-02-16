@@ -4,6 +4,6 @@ The iCub line has a shared repository where are stored all the configuration fil
 * create a local copy of the [iCub SVN repository](https://svn.robotology.eu/repos/iCubHardware-pub/trunk/mechanics/) (follow [this guide](https://github.com/loc2/loc2-commons/wiki/Setup-SVN-folder) if you don't know how to use SVN);
 * set the `start in` folder of your Creo shortcut to point to the *local* copy, i.e. where the file **`config.pro`** is located;
 
-Note:
+**Note**:
 * If you experience any issue with the commercial libraries, try first to [update](https://github.com/loc2/loc2-commons/wiki/Setup-SVN-folder#svn-workflow) your local copy.
 * Before [committing](https://github.com/loc2/loc2-commons/wiki/Setup-SVN-folder#svn-workflow) your modification to the *remote* server, or before [reverting](https://github.com/loc2/loc2-commons/wiki/Setup-SVN-folder#svn-workflow) your local changes **remember** to [delete Creo versioning files](https://github.com/loc2/loc2-commons/wiki/Delete-PTC-Creo-backup-files).
