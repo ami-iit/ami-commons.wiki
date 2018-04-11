@@ -1,0 +1,5 @@
+* [Book] [Modelica by Example](http://book.xogeny.com/)
+* [Interactive Book] [Introduction to Modelica with Examples in Modeling, Technology, and Applications ](http://omwebbook.openmodelica.org/)
+* [Reference] [Modelica Standard Library Documentation](http://doc.modelica.org/)
+* [Various] [Modelica Pubblications](https://www.modelica.org/publications)
+* [Various] [OpenModelica's User Documentation](https://openmodelica.org/useresresources/userdocumentation)
