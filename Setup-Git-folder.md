@@ -24,5 +24,7 @@ Only the first time, when you create the local folder from the given URL, you ha
 
 **Note**:  
 Remember that it is a good practice to always add a **commit LOG MESSAGE** and perform frequent pull/push in order to avoid as much as possible [CONFLICTS](https://confluence.atlassian.com/bitbucket/resolve-merge-conflicts-704414003.html) between your *local copy* and the *remote server* files and folders.
-Git Cheat Sheet - Git from Command Line
+
+### Git Cheat Sheet - Git from Command Line
+
 
