@@ -8,10 +8,11 @@ In order to access a Git repository you need to have:
 
 3. If the repository requires credentials to access, be sure to have read/write rights;
 
-Git client
+### Git client
 * In Windows, user-friendly and easy-to-use Git clients are [Sourcetree](https://www.sourcetreeapp.com/) or [Gitkraken](https://www.gitkraken.com/).
 * In Linux environments, a user-friendly and easy-to-use Git client is [Gitkraken](https://www.gitkraken.com/).
-Git workflow
+
+### Git workflow
 
 In general, when working with Git you can follow this basic workflow:
 * [DISCARD](https://community.atlassian.com/t5/Sourcetree-questions/How-do-I-revert-a-file-in-SourceTree-or-Where-is-the-missing/qaq-p/111958) all unnecessary changes to your *local files and folders*;
