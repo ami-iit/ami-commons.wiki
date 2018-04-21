@@ -7,6 +7,7 @@ In order to access a Git repository you need to have:
 2. The URL that identifies the remote server folder;
 
 3. If the repository requires credentials to access, be sure to have read/write rights;
+
 Git client
 * In Windows, user-friendly and easy-to-use Git clients are [Sourcetree](https://www.sourcetreeapp.com/) or [Gitkraken](https://www.gitkraken.com/).
 * In Linux environments, a user-friendly and easy-to-use Git client is [Gitkraken](https://www.gitkraken.com/).
