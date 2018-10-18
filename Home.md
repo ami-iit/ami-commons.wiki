@@ -8,11 +8,10 @@ Welcome to the loc2-commons wiki!
 
 * [[loc2's LaTeX Tips and Tricks]]
 
-* [[Modelica readings]]
-
 * **Get familiar with...**
     * [[Linux]]
     * [[Git]]
     * [[YARP]]
     * [[CMake]]
+    * [[Modelica]]
 
