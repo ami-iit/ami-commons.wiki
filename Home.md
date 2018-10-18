@@ -13,6 +13,5 @@ Welcome to the loc2-commons wiki!
     * [[Setup PTC Creo]]
     * [[Delete PTC Creo backup files]]
 
-* [[loc2's LateX Tips and Tricks]]
-
-
+* **Tips and Tricks about...**
+    * [[LateX]]
