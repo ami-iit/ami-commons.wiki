@@ -1,11 +1,11 @@
 Welcome to the loc2-commons wiki!
 
 * [[Get familiar with...]]
-    * [[Linux]]
-    * [[Git]]
-    * [[YARP]]
-    * [[CMake]]
-    * [[Modelica]]
+    * [Linux](/loc2/loc2-commons/wiki/Get-familiar-with-Linux)
+    * [Git](/loc2/loc2-commons/wiki/Get-familiar-with-Git)
+    * [YARP](/loc2/loc2-commons/wiki/Get-familiar-with-YARP)
+    * [CMake](/loc2/loc2-commons/wiki/Get-familiar-with-CMake)
+    * [Modelica](/loc2/loc2-commons/wiki/Get-familiar-with-Modelica)
 
 * [[How to...]]
     * [[Setup Git folder]]
@@ -14,4 +14,4 @@ Welcome to the loc2-commons wiki!
     * [[Delete PTC Creo backup files]]
 
 * [[Tips and Tricks about...]]
-    * [[LateX]]
+    * [LateX](/loc2/loc2-commons/wiki/Tips and Tricks about LateX)
