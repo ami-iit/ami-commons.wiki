@@ -1,1 +1,1 @@
-* [[LateX]]
+* [LateX](/loc2/loc2-commons/wiki/Tips-and-Tricks-about-LateX)
