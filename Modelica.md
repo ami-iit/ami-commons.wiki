@@ -1,4 +1,4 @@
-A collection of useful resources to get familiar with Modelica:
+A collection of useful resources to get familiar with **Modelica**:
 * [Book] [Modelica by Example](http://book.xogeny.com/)
 * [Slides and Exercises] [Introduction to Object-Oriented Modeling, Simulation, Debugging and Dynamic Optimization with Modelica using OpenModelica](https://openmodelica.org/doc/ModelicaShortCourse/) 
 * [Slides] [Introduction to Equation-Based, Object-Oriented modelling - the Modelica language](http://staff.polito.it/roberto.zanino/sub1/teach_files/modelica_minicourse/index_modelica.html) 
