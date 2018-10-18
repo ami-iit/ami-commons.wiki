@@ -14,4 +14,4 @@ Welcome to the loc2-commons wiki!
     * [[Delete PTC Creo backup files]]
 
 * [[Tips and Tricks about...]]
-    * [LateX](/loc2/loc2-commons/wiki/Tips and Tricks about LateX)
+    * [LateX](/loc2/loc2-commons/wiki/Tips-and-Tricks-about-LateX)
