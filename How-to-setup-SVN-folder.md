@@ -28,4 +28,4 @@ Only the **first time**, when you create the local folder from the given URL, yo
 
 Remember that it is a good practice to always add a commit [LOG MESSAGE](https://tortoisesvn.net/docs/nightly/TortoiseSVN_en/tsvn-dug-commit.html#tsvn-dug-commit-log) and perform frequent updates/commit in order to avoid as much as possible [CONFLICTS](https://tortoisesvn.net/docs/nightly/TortoiseSVN_en/tsvn-dug-conflicts.html) between your *local* copy and the *remote* server files and folders .
 
-If you are working with [PTC Creo](https://www.ptc.com/en/products/cad/creo) files, before step 1 remember to delete all the backup files and rename the most recent file to version ".1" (see [this guide](https://github.com/loc2/loc2-commons/wiki/Delete-PTC-Creo-backup-files) for further details).
+If you are working with [PTC Creo](https://www.ptc.com/en/products/cad/creo) files, before step 1 remember to delete all the backup files and rename the most recent file to version ".1" (see [this guide](https://github.com/loc2/loc2-commons/wiki/How-to-delete-PTC-Creo-backup-files) for further details).
