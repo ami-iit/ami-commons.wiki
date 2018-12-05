@@ -1,11 +1,11 @@
-Downloading a single dataset folder is tricky if you rely on the Gitlab interface, as it is for pulling/pushing changes without having the full repository content on your local machine. this is a critical requirement if you are dealing with very large repositories like this one (>10 Go).
+Sometimes you wish to download from or synchronize with a remote repo a single folder containing a dataset, images, or just a couple of files, without pulling the full repository content on your local machine. this is a critical requirement if you are dealing with very large repositories (>10 Go).
 
 ### How to sync a single folder on git
 
-1. first create the local repo and populate the full `.git` folder content from the gitlab repo (in our case \<repo\> = **icub-insitu-ft-analysis-big-datasets**):
+1. first create the local repo and populate the remote full `.git` folder content (for instance from Github or Gitlab):
 ``` 
-git init <repo>
-cd <repo>
+cd <repoPath>
+git init
 git remote add origin <repoUrl>
 ```
 
@@ -16,11 +16,11 @@ git config core.sparseCheckout true
 
 3. write in file `sparse-checkout` the list of folders you wish to synchronize
 ```
-echo "2017_12_20_Green_iCub_leftLegFoot" >> .git/info/sparse-checkout
-echo "2018_01_11_Green_iCub_FTsaturationCheck" >> .git/info/sparse-checkout
+echo "<folder_name_1>" >> .git/info/sparse-checkout
+echo "<folder_name_2>" >> .git/info/sparse-checkout
 ```
 
-4. Fetch the repo
+4. Pull the repo (downloads the full repo history info, but not all the files contents, only the ones in the selected folder)
 ```
-git fetch origin
+git pull origin master
 ```
