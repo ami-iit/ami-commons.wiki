@@ -2,7 +2,7 @@ Sometimes you wish to download from or synchronize with a remote repo a single f
 
 ### How to sync a single folder on git
 
-1. first create the local repo and populate the remote full `.git` folder content (for instance from Github or Gitlab):
+1. first create and init the local repo (creates the .git but doesn't fully populate it):
 ``` 
 cd <repoPath>
 git init
