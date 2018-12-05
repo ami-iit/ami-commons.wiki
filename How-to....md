@@ -2,3 +2,4 @@
 * [Setup SVN folder](/loc2/loc2-commons/wiki/How-to-setup-SVN-folder)
 * [Setup PTC Creo](/loc2/loc2-commons/wiki/How-to-setup-PTC-Creo)
 * [Delete PTC Creo backup files](/loc2/loc2-commons/wiki/How-to-delete-PTC-Creo-backup-files)
+* [Sync a single folder from a remote git repository](https://github.com/loc2/loc2-commons/wiki/How-to-sync-a-single-folder-from-a-remote-git-repository)
