@@ -4,7 +4,7 @@ Welcome to the loc2-commons wiki!
     * [Linux](/loc2/loc2-commons/wiki/Get-familiar-with-Linux)
     * [Git](/loc2/loc2-commons/wiki/Get-familiar-with-Git)
     * [YARP](/loc2/loc2-commons/wiki/Get-familiar-with-YARP)
-    * [C++](/loc2/loc2-commons/wiki/Get-familiar-with-CXX)
+    * [C++](/loc2/loc2-commons/wiki/Get-familiar-with-Cxx)
     * [CMake](/loc2/loc2-commons/wiki/Get-familiar-with-CMake)
     * [Modelica](/loc2/loc2-commons/wiki/Get-familiar-with-Modelica)
 
