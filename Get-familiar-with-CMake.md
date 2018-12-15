@@ -1,6 +1,6 @@
 A collection of useful resources to get familiar with **CMake**:
 
-
+* [Tutorial] [The C++ Build Process Explained](https://github.com/green7ea/cpp-compilation): not on CMake, but it is a good introduction to the C++ build process, that is the sequence of steps necessary to obtain a program from the C++ sources, and that CMake automates.
 * [Tutorial] [Introduction to CMake by Example](http://derekmolloy.ie/hello-world-introductions-to-cmake/)
 * [Book] [CGold: The Hitchhiker’s Guide to the CMake](https://cgold.readthedocs.io/en/latest/)
 * [Book] [Professional CMake: A Practical Guide](https://crascit.com/professional-cmake/) (ask to @traversaro)
