@@ -1,4 +1,4 @@
-A collection of useful resources to get familiar with **CMake**:
+A collection of useful resources to get familiar with **C++**:
 
 * [Tutorial] [The C++ Build Process Explained](https://github.com/green7ea/cpp-compilation)
 * [Interactive Tutorial] [learn-cpp](https://www.learn-cpp.org/)
