@@ -7,6 +7,7 @@ Welcome to the loc2-commons wiki!
     * [C++](/loc2/loc2-commons/wiki/Get-familiar-with-Cxx)
     * [CMake](/loc2/loc2-commons/wiki/Get-familiar-with-CMake)
     * [Modelica](/loc2/loc2-commons/wiki/Get-familiar-with-Modelica)
+    * [OPC UA](/dic-iit/loc2-commons/wiki/Get-familiar-with-OPC-UA)
 
 * [[How to...]]
     * [Setup Git folder](/loc2/loc2-commons/wiki/How-to-setup-Git-folder)
