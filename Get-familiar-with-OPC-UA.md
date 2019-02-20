@@ -4,3 +4,4 @@ A collection of useful resources to get familiar with [**OPC UA**](https://opcfo
 * [Documentation] [open62541](https://open62541.org/doc/current/): The documentation of open62541, a C-based implementation of OPC UA protocols. 
 * [Specification] [OPC UA Specification](https://opcfoundation.org/developer-tools/specifications-unified-architecture)
 * [Specification] [OPC UA Standard Information Models](https://opcfoundation.org/developer-tools/specifications-opc-ua-information-models)
+* [Tool] [UaExpert](https://www.unified-automation.com/products/development-tools/uaexpert.html): General purpouse OPC UA client, useful to quickly inspect data esposed by a OPC UA server.
