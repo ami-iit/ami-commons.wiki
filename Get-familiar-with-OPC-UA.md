@@ -1,0 +1,6 @@
+A collection of useful resources to get familiar with [**OPC UA**](https://opcfoundation.org/about/opc-technologies/opc-ua/):
+* [Book] [OPC Unified Architecture](https://www.amazon.com/OPC-Unified-Architecture-Wolfgang-Mahnke/dp/3540688986/ref=sr_1_1?ie=UTF8&s=books&qid=1209506074&sr=8-1)
+* [Documentation] [OPC Introduction](https://documentation.unified-automation.com/uasdkhp/1.0.0/html/_l1_opc_introduction.html): This is part of the documentation of a commercial OPC UA stack, but it provides a good introdution to OPC UA.
+* [Documentation] [open62541](https://open62541.org/doc/current/): The documentation of open62541, a C-based implementation of OPC UA protocols. 
+* [Specification] [OPC UA Specification](https://opcfoundation.org/developer-tools/specifications-unified-architecture)
+* [Specification] [OPC UA Standard Information Models](https://opcfoundation.org/developer-tools/specifications-opc-ua-information-models)
