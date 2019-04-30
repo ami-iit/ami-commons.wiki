@@ -1,4 +1,7 @@
 A collection of useful resources to get familiar with [**OPC UA**](https://opcfoundation.org/about/opc-technologies/opc-ua/):
+* [Blog] [OPC UA rocks](https://opcua.rocks/)
+  * [Article] [OPC UA Address Space](https://opcua.rocks/address-space/)
+  * [Article] [How to create custom OPC UA Information Models](https://opcua.rocks/custom-information-models/)
 * [Video] [Uwe Steinkrauss - OPC UA Technical Introduction](https://www.youtube.com/watch?v=nYMbQiRqK74)
 * [Book] [OPC Unified Architecture](https://www.amazon.com/OPC-Unified-Architecture-Wolfgang-Mahnke/dp/3540688986/ref=sr_1_1?ie=UTF8&s=books&qid=1209506074&sr=8-1)
 * [Documentation] [OPC Introduction](https://documentation.unified-automation.com/uasdkhp/1.0.0/html/_l1_opc_introduction.html): This is part of the documentation of a commercial OPC UA stack, but it provides a good introdution to OPC UA.
