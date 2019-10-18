@@ -9,4 +9,5 @@ A collection of useful resources to get familiar with [**OPC UA**](https://opcfo
 * [Slides] [OPC UA Information Modelling](https://www.automaatioseura.fi/site/assets/files/1442/opc_6_hunkar_informationmodel-4.pdf)
 * [Specification] [OPC UA Specification](https://opcfoundation.org/developer-tools/specifications-unified-architecture)
 * [Specification] [OPC UA Standard Information Models](https://opcfoundation.org/developer-tools/specifications-opc-ua-information-models)
+* [Specification] [OPC 40010-1 - Robotics Part 1: Vertical Integration](https://opcfoundation.org/developer-tools/specifications-opc-ua-information-models/opc-unified-architecture-for-robotics/)
 * [Tool] [UaExpert](https://www.unified-automation.com/products/development-tools/uaexpert.html): General purpouse OPC UA client, useful to quickly inspect data esposed by a OPC UA server.
