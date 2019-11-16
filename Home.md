@@ -5,7 +5,7 @@ Welcome to the dic-iit-commons wiki!
     * [Git](/loc2/loc2-commons/wiki/Get-familiar-with-Git)
     * [YARP](/loc2/loc2-commons/wiki/Get-familiar-with-YARP)
     * [C++](/loc2/loc2-commons/wiki/Get-familiar-with-Cxx)
-    * [Symbols, Linkers, Loaders and ...](Get-familiar-with-Symbols,-Linkers,-Loaders-and-...)
+    * [Symbols, Linkers, Loaders and ...](Get-familiar-with-Symbols,-Linkers,-Loaders-and)
     * [CMake](/loc2/loc2-commons/wiki/Get-familiar-with-CMake)
     * [Modelica](/loc2/loc2-commons/wiki/Get-familiar-with-Modelica)
     * [OPC UA](/dic-iit/loc2-commons/wiki/Get-familiar-with-OPC-UA)
