@@ -5,7 +5,7 @@ Welcome to the loc2-commons wiki!
     * [Git](/loc2/loc2-commons/wiki/Get-familiar-with-Git)
     * [YARP](/loc2/loc2-commons/wiki/Get-familiar-with-YARP)
     * [C++](/loc2/loc2-commons/wiki/Get-familiar-with-Cxx)
-    * [Symbols, Linkers and Loaders](loc2/loc2-commons/wiki/Get-familiar-with-Symbols-Linkers-and-Loaders)
+    * [Symbols, Linkers and Loaders](dic-iit/dic-commons/wiki/Get-familiar-with-Symbols-Linkers-and-Loaders)
     * [CMake](/loc2/loc2-commons/wiki/Get-familiar-with-CMake)
     * [Modelica](/loc2/loc2-commons/wiki/Get-familiar-with-Modelica)
     * [OPC UA](/dic-iit/loc2-commons/wiki/Get-familiar-with-OPC-UA)
