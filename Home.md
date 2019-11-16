@@ -1,4 +1,4 @@
-Welcome to the loc2-commons wiki!
+Welcome to the dic-iit-commons wiki!
 
 * [[Get familiar with...]]
     * [Linux](/loc2/loc2-commons/wiki/Get-familiar-with-Linux)
