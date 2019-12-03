@@ -1,4 +1,6 @@
 A collection of useful resources to get familiar with [**OPC UA**](https://opcfoundation.org/about/opc-technologies/opc-ua/):
+* [Official Brochure] [OPC Unified Architecture Interoperability for Industrie 4.0 and the Internet of Things](https://opcfoundation.org/wp-content/uploads/2017/11/OPC-UA-Interoperability-For-Industrie4-and-IoT-EN.pdf)
+* [Official Podcast] [OPC Foundation Podcast](https://opcfoundation.org/resources/podcast/)
 * [Blog] [OPC UA rocks](https://opcua.rocks/)
   * [Article] [OPC UA Address Space](https://opcua.rocks/address-space/)
   * [Article] [How to create custom OPC UA Information Models](https://opcua.rocks/custom-information-models/)
