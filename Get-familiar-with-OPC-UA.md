@@ -1,6 +1,5 @@
 A collection of useful resources to get familiar with [**OPC UA**](https://opcfoundation.org/about/opc-technologies/opc-ua/):
 * [Official Brochure] [OPC Unified Architecture Interoperability for Industrie 4.0 and the Internet of Things](https://opcfoundation.org/wp-content/uploads/2017/11/OPC-UA-Interoperability-For-Industrie4-and-IoT-EN.pdf)
-* [Official Podcast] [OPC Foundation Podcast](https://opcfoundation.org/resources/podcast/)
 * [Blog] [OPC UA rocks](https://opcua.rocks/)
   * [Article] [OPC UA Address Space](https://opcua.rocks/address-space/)
   * [Article] [How to create custom OPC UA Information Models](https://opcua.rocks/custom-information-models/)
@@ -13,4 +12,5 @@ A collection of useful resources to get familiar with [**OPC UA**](https://opcfo
 * [Specification] [OPC UA Standard Information Models](https://opcfoundation.org/developer-tools/specifications-opc-ua-information-models)
 * [Specification] [OPC 40010-1 - Robotics Part 1: Vertical Integration](https://opcfoundation.org/developer-tools/specifications-opc-ua-information-models/opc-unified-architecture-for-robotics/)
 * [Tool] [UaExpert](https://www.unified-automation.com/products/development-tools/uaexpert.html): General purpouse OPC UA client, useful to quickly inspect data esposed by a OPC UA server.
-* [Mailing List] [OPC Foundation Official Mailing List](https://us11.campaign-archive.com/home/?u=985c0cd19c56f5330816cdf29&id=cb6427f95f)
+* [Official Podcast] [OPC Foundation Podcast](https://opcfoundation.org/resources/podcast/)
+* [Official Mailing List] [OPC Foundation Mailing List](https://us11.campaign-archive.com/home/?u=985c0cd19c56f5330816cdf29&id=cb6427f95f)
