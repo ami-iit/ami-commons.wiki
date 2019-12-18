@@ -15,3 +15,4 @@ A collection of useful resources to get familiar with [**OPC UA**](https://opcfo
 * [Official Podcast] [OPC Foundation Podcast](https://opcfoundation.org/resources/podcast/)
 * [Official Mailing List] [OPC Foundation Mailing List](https://us11.campaign-archive.com/home/?u=985c0cd19c56f5330816cdf29&id=cb6427f95f)
 * [Presentation] [OPC UA Robotics Information Model](http://fs.gongkong.com/uploadfile/Opc/PPT/0712/05VDMA_en.pdf)
+* [Documentation] [Access OPC UA data from MATLAB and Simulink](https://mathworks.com/discovery/opc-ua.html)
