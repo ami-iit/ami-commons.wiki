@@ -14,3 +14,4 @@ A collection of useful resources to get familiar with [**OPC UA**](https://opcfo
 * [Tool] [UaExpert](https://www.unified-automation.com/products/development-tools/uaexpert.html): General purpouse OPC UA client, useful to quickly inspect data esposed by a OPC UA server.
 * [Official Podcast] [OPC Foundation Podcast](https://opcfoundation.org/resources/podcast/)
 * [Official Mailing List] [OPC Foundation Mailing List](https://us11.campaign-archive.com/home/?u=985c0cd19c56f5330816cdf29&id=cb6427f95f)
+* [Presentation] [OPC UA Robotics Information Model](http://fs.gongkong.com/uploadfile/Opc/PPT/0712/05VDMA_en.pdf)
