@@ -1,6 +1,6 @@
 Welcome to the dic-iit-commons wiki!
 
-* [[Get familiar with...]]
+* Get familiar with...
     * [Linux](/loc2/loc2-commons/wiki/Get-familiar-with-Linux)
     * [Git](/loc2/loc2-commons/wiki/Get-familiar-with-Git)
     * [YARP](/loc2/loc2-commons/wiki/Get-familiar-with-YARP)
