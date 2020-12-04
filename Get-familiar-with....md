@@ -1,5 +1,0 @@
-* [Linux](/loc2/loc2-commons/wiki/Get-familiar-with-Linux)
-* [Git](/loc2/loc2-commons/wiki/Get-familiar-with-Git)
-* [YARP](/loc2/loc2-commons/wiki/Get-familiar-with-YARP)
-* [CMake](/loc2/loc2-commons/wiki/Get-familiar-with-CMake)
-* [Modelica](/loc2/loc2-commons/wiki/Get-familiar-with-Modelica)
