@@ -15,6 +15,7 @@ Welcome to the dic-iit-commons wiki!
     * [Setup SVN folder](/loc2/loc2-commons/wiki/How-to-setup-SVN-folder)
     * [Setup PTC Creo](/loc2/loc2-commons/wiki/How-to-setup-PTC-Creo)
     * [Delete PTC Creo backup files](/loc2/loc2-commons/wiki/How-to-delete-PTC-Creo-backup-files)
+    * [Use Shrinkwrap in PTC Creo](https://github.com/dic-iit/dic-commons/wiki/Use-Shrinkwrap-in-PTC-Creo)
 
 * Tips and Tricks about...
     * [LateX](/loc2/loc2-commons/wiki/Tips-and-Tricks-about-LateX)
