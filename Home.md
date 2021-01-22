@@ -13,7 +13,7 @@ Welcome to the dic-iit-commons wiki!
 * How to...
     * [Setup Git folder](/loc2/loc2-commons/wiki/How-to-setup-Git-folder)
     * [Setup SVN folder](/loc2/loc2-commons/wiki/How-to-setup-SVN-folder)
-    * [Setup PTC Creo](How-to-setup-PTC-Creo)
+    * [Install and Setup PTC Creo](How-to-Install-and-Setup-PTC-Creo)
     * [Delete PTC Creo backup files](How-to-delete-PTC-Creo-backup-files)
     * [Use Shrinkwrap in PTC Creo](dic-iit/dic-commons/wiki/Use-Shrinkwrap-in-PTC-Creo)
     * [Install ANSYS on Windows Machine](https://github.com/dic-iit/dic-commons/wiki/Install-ANSYS-on-Windows-Machine)
