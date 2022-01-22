@@ -18,6 +18,7 @@ Welcome to the dic-iit-commons wiki!
     * [Use Shrinkwrap in PTC Creo](Use-Shrinkwrap-in-PTC-Creo)
     * [Install ANSYS on Windows Machine](Install-ANSYS-on-Windows-Machine)
     * [How to create a simscape model starting from CAD](https://github.com/ami-iit/element_morphing-cover-design/wiki/How-to-create-a-simscape-model-starting-from-CAD)
+    * [How to prepare PTC Creo Mechanism for URDF](https://github.com/icub-tech-iit/cad-libraries/wiki/Prepare-PTC-Creo-Mechanism-for-URDF)
 
 * Tips and Tricks about...
     * [LateX](Tips-and-Tricks-about-LateX)
