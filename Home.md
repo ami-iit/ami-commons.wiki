@@ -1,22 +1,22 @@
 Welcome to the dic-iit-commons wiki!
 
 * Get familiar with...
-    * [Linux](/loc2/loc2-commons/wiki/Get-familiar-with-Linux)
-    * [Git](/loc2/loc2-commons/wiki/Get-familiar-with-Git)
-    * [YARP](/loc2/loc2-commons/wiki/Get-familiar-with-YARP)
-    * [C++](/loc2/loc2-commons/wiki/Get-familiar-with-Cxx)
+    * [Linux](Get-familiar-with-Linux)
+    * [Git](Get-familiar-with-Git)
+    * [YARP](Get-familiar-with-YARP)
+    * [C++](Get-familiar-with-Cxx)
     * [Symbols, Linkers, Loaders and ...](Get-familiar-with-Symbols,-Linkers,-Loaders-and)
-    * [CMake](/loc2/loc2-commons/wiki/Get-familiar-with-CMake)
-    * [Modelica](/loc2/loc2-commons/wiki/Get-familiar-with-Modelica)
-    * [OPC UA](/dic-iit/loc2-commons/wiki/Get-familiar-with-OPC-UA)
+    * [CMake](Get-familiar-with-CMake)
+    * [Modelica](Get-familiar-with-Modelica)
+    * [OPC UA](Get-familiar-with-OPC-UA)
 
 * How to...
-    * [Setup Git folder](/loc2/loc2-commons/wiki/How-to-setup-Git-folder)
-    * [Setup SVN folder](/loc2/loc2-commons/wiki/How-to-setup-SVN-folder)
+    * [Setup Git folder](How-to-setup-Git-folder)
+    * [Setup SVN folder](How-to-setup-SVN-folder)
     * [Install and Setup PTC Creo](How-to-Install-and-Setup-PTC-Creo)
     * [Delete PTC Creo backup files](How-to-delete-PTC-Creo-backup-files)
-    * [Use Shrinkwrap in PTC Creo](dic-iit/dic-commons/wiki/Use-Shrinkwrap-in-PTC-Creo)
-    * [Install ANSYS on Windows Machine](https://github.com/dic-iit/dic-commons/wiki/Install-ANSYS-on-Windows-Machine)
+    * [Use Shrinkwrap in PTC Creo](Use-Shrinkwrap-in-PTC-Creo)
+    * [Install ANSYS on Windows Machine](Install-ANSYS-on-Windows-Machine)
 
 * Tips and Tricks about...
-    * [LateX](/loc2/loc2-commons/wiki/Tips-and-Tricks-about-LateX)
+    * [LateX](Tips-and-Tricks-about-LateX)
