@@ -17,6 +17,7 @@ Welcome to the dic-iit-commons wiki!
     * [Delete PTC Creo backup files](How-to-delete-PTC-Creo-backup-files)
     * [Use Shrinkwrap in PTC Creo](Use-Shrinkwrap-in-PTC-Creo)
     * [Install ANSYS on Windows Machine](Install-ANSYS-on-Windows-Machine)
+    * [How to create a simscape model starting from CAD](https://github.com/ami-iit/element_morphing-cover-design/wiki/How-to-create-a-simscape-model-starting-from-CAD)
 
 * Tips and Tricks about...
     * [LateX](Tips-and-Tricks-about-LateX)
