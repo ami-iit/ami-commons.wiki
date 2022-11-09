@@ -2,6 +2,7 @@ Welcome to the dic-iit-commons wiki!
 
 * Get familiar with...
     * [Linux](Get-familiar-with-Linux)
+    * [Real Time Linux Programming](https://shuhaowu.com/blogseries.html#rt-linux-programming)
     * [Git](Get-familiar-with-Git)
     * [YARP](Get-familiar-with-YARP)
     * [C++](Get-familiar-with-Cxx)
