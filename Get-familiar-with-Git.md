@@ -1,4 +1,5 @@
 A collection of useful resources to get familiar with **Git**:
+* [MIT's The Missing Semester of Your CS Education] [Version Control](https://missing.csail.mit.edu/2020/version-control/)
 * [Interactive tutorial] [Resources to learn Git](http://try.github.io/)
 * [Videogame] [Oh My Git!](https://ohmygit.org/)
 * [Interactive tutorial] [Git Real](https://www.pluralsight.com/courses/code-school-git-real)
