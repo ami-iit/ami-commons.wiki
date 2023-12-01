@@ -10,4 +10,4 @@ We generally use the [Spekan Purge Tool](https://github.com/ami-iit/ami-commons/
 
 **Note**:
 
-PTC has a propietary PLM software (i.e. [Windchill](https://www.ptc.com/en/products/plm/plm-products/windchill)) to handle different file revision without having to manually rename the files, but until now, IIT has not purchased any license.
+PTC has a propietary PLM software (i.e. [Windchill](https://www.ptc.com/en/products/plm/plm-products/windchill)) to handle different file revision without having to manually rename the files, but until late 2023, IIT has not purchased any license.
