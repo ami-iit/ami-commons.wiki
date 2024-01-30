@@ -1,4 +1,4 @@
-Welcome to the dic-iit-commons wiki!
+Welcome to the ami-commons wiki!
 
 * Get familiar with...
     * [Linux](Get-familiar-with-Linux)
