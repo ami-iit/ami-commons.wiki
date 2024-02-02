@@ -10,3 +10,4 @@ A collection of useful resources to get familiar with **C++**:
 * [Youtube Videos] [Modern C++ (Lecture & Tutorials, 2020, Vizzo & Stachniss)](https://youtube.com/playlist?list=PLgnQpQtFTOGRM59sr3nSL8BmeMZR9GCIA&si=VomlEz8J1gjEtvnI) suggested by @LoreMoretti (great video lectures from Bonn University)
 * [Book] [Accelerated C++: Practical Programming by Example](https://www.amazon.com/Accelerated-C-Practical-Programming-Example/dp/020170353X) by Andrew Koenig and Barbara Moo (old book but still relevant) - available in lab;
 * [Tutorial] [CMake tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html) (official tutorial about CMake)
+* [Slides] [Multi-Threading in C++](https://www.linkedin.com/feed/update/urn:li:activity:7056959773614710784/)
